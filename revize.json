@@ -373,20 +373,6 @@
       ]
     },
     {
-      "id": "25",
-      "title": "Garáž s autem – vizualizace",
-      "before": "preview-07a8795cb9f0654d8f17d646a2f5d159d15996fd538020d1864236c2a4610cfd.bin",
-      "beforeDownload": "full-5b1c90d31a5bbf1ceeac1f22d48cb897bd6ce551a31de764e1a3a8886521dddc.bin",
-      "thumbnail": "preview-4fd1eeea0a7a955b23dabfc8dd09b4712f879d9b3140a73f235604bec2890daa.bin",
-      "versions": [
-        {
-          "revision": 1,
-          "image": "preview-1d179f96afcd8106b82cad79056e263dc3464945404f5ceb88742c5e495213fc.bin",
-          "download": "full-ca1aa1886af0549adeb2106ea1ac978c522236ad27fe77909c0903647d1e6a8b.bin"
-        }
-      ]
-    },
-    {
       "id": "26",
       "title": "Dům z ulice – bližší pohled",
       "before": "preview-ed33ae796da9f91793c892400f5e98c9c009701c1b9342bd8f0f92cd4d039c88.bin",

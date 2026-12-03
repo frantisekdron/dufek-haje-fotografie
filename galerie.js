@@ -393,14 +393,14 @@ el('form').addEventListener('submit', async event => {
 });
 
 function buildThumbnails() {
-  for (const [i, entry] of manifest.photos.entries()) {
+  for (const entry of manifest.photos) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'thumb';
     const img = new Image();
     img.alt = '';
     const title = document.createElement('span');
-    title.textContent = (i + 1) + ' · ' + entry.title;
+    title.textContent = entry.id + ' · ' + entry.title;
     const mark = document.createElement('span');
     mark.textContent = 'OK';
     mark.className = 'approved-mark';
@@ -416,7 +416,7 @@ function buildThumbnails() {
 function markActive() {
   const position = manifest.photos.findIndex(entry => entry.id === active.id);
   el('photo-title').textContent = active.title;
-  el('photo-number').textContent = (position + 1) + ' / ' + manifest.photos.length + ' · ' + active.id;
+  el('photo-number').textContent = (position + 1) + ' / ' + manifest.photos.length + ' · snímek ' + active.id;
   for (const [id, { button }] of thumbnails) {
     if (id === active.id) button.setAttribute('aria-current', 'true');
     else button.removeAttribute('aria-current');
