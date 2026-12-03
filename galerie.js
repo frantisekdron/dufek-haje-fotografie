@@ -500,6 +500,7 @@ function markActive() {
   const group = collectionOf(active);
   const entries = inCollection(group);
   lastSelected.set(group, active.id);
+  el('metro-dalsi').hidden = active.id !== 'POI-METRO';
   el('photo-title').textContent = active.title;
   el('photo-number').textContent = group === 'vizualizace'
     ? shownNumber(active) + ' · Možný budoucí stav podle studie · DJI ' + active.camera
@@ -652,6 +653,12 @@ async function start() {
     mediaKey = await crypto.subtle.importKey('raw', bytes, 'AES-GCM', false, ['decrypt']);
     token = b64(new Uint8Array(await crypto.subtle.digest('SHA-256', encoder.encode('review:' + secret))));
     await unlockDownloadAll().catch(() => { allLink.textContent = 'Odkaz ke stažení není dostupný'; });
+    const shareSigningKey = await crypto.subtle.importKey('raw', bytes, { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+    for (const link of el('metro-dalsi').querySelectorAll('[data-pohled]')) {
+      const kind = link.dataset.pohled;
+      const signature = await crypto.subtle.sign('HMAC', shareSigningKey, encoder.encode('dufek-haje/metro-samostatne/v1/' + kind));
+      link.href = 'metro/' + kind + '/#k=' + b64(new Uint8Array(signature));
+    }
     manifest = await loadManifest();
     try {
       const saved = JSON.parse(localStorage.getItem(draftKey));

@@ -6,55 +6,31 @@
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex,nofollow,noarchive">
   <meta name="theme-color" content="#f7f6f2">
-  <title>Metro Háje – 7 minut pěšky · Reality Dufek &amp; Partneři</title>
-  <style>
-    *{box-sizing:border-box}
-    body{margin:0;background:#f7f6f2;color:#182b25;font:16px/1.45 system-ui,sans-serif}
-    main{max-width:1500px;margin:auto;padding:clamp(16px,3vw,48px)}
-    header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
-    h1{font-size:clamp(23px,3vw,40px);margin:0;line-height:1.13}
-    p{margin:5px 0 0;color:#52605b}
-    a{display:inline-block;background:#235a46;color:white;text-decoration:none;font-weight:650;padding:11px 20px;border-radius:4px}
-    a:focus-visible{outline:3px solid #b88916;outline-offset:3px}
-    img{display:block;width:100%;height:auto;background:#e8e7e1}
-    [hidden]{display:none}
-  </style>
+  <title>Věže Kupa a metro Háje · Reality Dufek &amp; Partneři</title>
+  <link rel="stylesheet" href="./fotografie.css?v=1">
 </head>
 <body>
   <main>
     <header>
-      <div><h1>Metro Háje – 7 minut pěšky</h1><p>Reality Dufek &amp; Partneři · JPG 6016 × 3384 px</p></div>
-      <a id="download" download="28_Metro-Haje-7-min-pesky.jpg" hidden>Stáhnout JPG ↓</a>
+      <div>
+        <h1>Věže Kupa a metro Háje</h1>
+        <p>Políčko z dronového videa DJI 0483 · 1. prosince 2026 · čas 0,94 s</p>
+        <p class="details">JPG · 6 016 × 3 384 px</p>
+      </div>
+      <a id="download" class="save" hidden>Stáhnout JPG ↓</a>
     </header>
-    <p id="status" role="status">Načítám fotografii…</p>
-    <img id="photo" hidden width="6016" height="3384" alt="Zimní pohled z dronu s označenými věžemi Kupa, volnočasovým areálem Kupeckého a směrem k metru Háje. Pěšky od domu přibližně sedm minut.">
+    <nav id="controls" aria-label="Zobrazená verze" hidden>
+      <button type="button" id="marked" aria-pressed="false">S popisky</button>
+      <button type="button" id="original" aria-pressed="false">Původní políčko videa</button>
+    </nav>
+    <p id="status" role="status" aria-live="polite">Načítám fotografii…</p>
+    <figure>
+      <img id="photo" hidden alt="">
+      <figcaption id="caption" hidden>Obě věže Kupa jsou vidět nad hřištěm v původním videu. Směrový bod ukazuje ke stanici metra Háje.</figcaption>
+    </figure>
+
   </main>
-  <script type="module">
-    const status = document.getElementById('status');
-    const secret = new URLSearchParams(location.hash.slice(1)).get('k') || '';
-    async function showPhoto() {
-      if (!/^[A-Za-z0-9_-]{43}$/.test(secret)) {
-        status.textContent = 'K otevření fotografie je potřeba celý sdílený odkaz.';
-        return;
-      }
-      const raw = Uint8Array.from(atob(secret.replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0));
-      const key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
-      const name = 'foto-1f8e0e146be532ab8e63ebeaf489620767ec37d7463747f3ce7001758f6dfd1e.bin';
-      const response = await fetch(name);
-      if (!response.ok) throw Error();
-      const bytes = new Uint8Array(await response.arrayBuffer());
-      const clear = await crypto.subtle.decrypt({name:'AES-GCM', iv:bytes.subarray(0,12), additionalData:new TextEncoder().encode(name)}, key, bytes.subarray(12));
-      const url = URL.createObjectURL(new Blob([clear], {type:'image/jpeg'}));
-      const photo = document.getElementById('photo');
-      photo.src = url;
-      await photo.decode();
-      photo.hidden = false;
-      const link = document.getElementById('download');
-      link.href = url;
-      link.hidden = false;
-      status.hidden = true;
-    }
-    showPhoto().catch(() => { status.textContent = 'Fotografii se nepodařilo otevřít. Zkontrolujte celý odkaz a zkuste stránku načíst znovu.'; });
-  </script>
+  <script id="settings" type="application/json">{"title": "Věže Kupa a metro Háje", "source": "Políčko z dronového videa DJI 0483 · 1. prosince 2026 · čas 0,94 s", "text": "Obě věže Kupa jsou vidět nad hřištěm v původním videu. Směrový bod ukazuje ke stanici metra Háje.", "alt": "Zimní pohled z dronu na věže Kupa, sportoviště Kupeckého a směr k metru Háje.", "orig_alt": "Neobarvené políčko z klipu DJI 0483. Dvě věže Kupa s propojovací lávkou stojí za hřištěm.", "file": "28_Metro-Haje-7-min-pesky.jpg", "source_file": "DJI_0483_0-94s_bez-uprav.jpg", "original_label": "Původní políčko videa", "date": "2026-12-01", "width": 6016, "height": 3384, "current": {"preview": "preview-48c2fd0f21fc70920d7c557497043479cd50bebe649b8a63c41edee4366b1366.bin", "full": "foto-1f8e0e146be532ab8e63ebeaf489620767ec37d7463747f3ce7001758f6dfd1e.bin", "local": true}, "before": {"preview": "preview-c58fad93033043f17c6f3040bffbac5d7df64307816b3650b6604e1b06d74a17.bin", "full": "foto-0d75db0ec034f524646c265a226ebb807424f694a9bc62534a145b7b044e7c1d.bin"}, "base": "https://raw.githubusercontent.com/frantisekdron/dufek-haje-fotografie/b9fb1a6555534528efcffd06f7ab0338e83de3c8/video/"}</script>
+  <script type="module" src="./porovnani.js?v=1"></script>
 </body>
 </html>
