@@ -1,0 +1,999 @@
+{
+  "defaultPhoto": "01",
+  "photos": [
+    {
+      "id": "01",
+      "title": "Nabízený dům – barevné označení",
+      "before": "preview-459bf551e4374224515afeffef76eaa5a33d264fae4256f1217b6f4cc575ba8d.bin",
+      "beforeDownload": "full-d9149eb33e089e380470eb3b185b370247fea7b66db2224633d76a4a0bb4fd56.bin",
+      "thumbnail": "preview-145f7a024f341aef4ed39a634493fa59353a66b295b9b52d45207e927491773a.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-90d5491b20d06d9f3b2fa3b7f9dd49cfd14845ed6275fed77ec90b4b80d7c58b.bin",
+          "download": "full-6a8f9407d542ed8471f9839f1e1c60795bffa054b3a05c364428c522638132fc.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-2f46f9af43dd2c4245f9c3ccc878a6e211909d3f7a3413cc198f5f986062a762.bin",
+          "download": "full-cb0025113a6f5665802d8caab9e2333f3888afb5766517c1a1e8cef403becf01.bin"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "Obytný pokoj s terasou",
+      "before": "preview-88adc770f76688d1a394fe1ebd7412c53953f38094d5987d0062edca24422893.bin",
+      "beforeDownload": "full-dcd8de7cfa5ca21c472c8c08c8e4758acef6ed5c74f717faecb7722af3c42f27.bin",
+      "thumbnail": "preview-6198594e91f5657a6995a995fa91db73804da6cef0bf25a5e381aaeec30170c0.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-6ec86ade664dda4396ff9aa8af90dac1ef15995deed00d75295f136bb2622d46.bin",
+          "download": "full-d66e72e9d47b30feb4011f15cd3a7af7b6f566e85e2fb98431627f6bd77c938f.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-6afc94e660888326ec509912150535eabfa13fb73a8aed8f89049dc89e1b3ff5.bin",
+          "download": "full-4ad0d85d8d60408b0b60efcf606f4195a65ec90809cacb698ee8bf191c52a165.bin"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "Místnost s přípravou kuchyně",
+      "before": "preview-9a9a7ab3658f7bbf60f645c75107199b1c998886687e0c0afb46da9c0f4f34af.bin",
+      "beforeDownload": "full-3182681c27b567f942a0469f160ec3ac91622753e70af51c31b321fefd8ab8b0.bin",
+      "thumbnail": "preview-2046cec6f4cdaa19172302342e1947c72d300bc9573ed7f0c19725c616a79142.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-9a9a7ab3658f7bbf60f645c75107199b1c998886687e0c0afb46da9c0f4f34af.bin",
+          "download": "full-4bf97b2dfbcecc31f78e1c63291a33784ad777c50cbe9b75eeb44e2d5af47bf8.bin"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "Dům a terasa zezadu",
+      "before": "preview-e74089c4742d1e8da58319a04125f3d85e031f0e8dd4ee7f1c5554c4fa9340d7.bin",
+      "beforeDownload": "full-75a07d4d9e60ae44df0f4886e40d55bef99233b0d31764919a105c41e59caddd.bin",
+      "thumbnail": "preview-fe9ae97735d4d260ba60a504cd11737870777973b67a41d04ee4fd9e836aca5c.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-28fafff9b7efb6714b1a51245559f391355ab9750f6c96294051e20abbee3d49.bin",
+          "download": "full-96e18d2f9a471ca78542ca0bb2a5f497e37d68aa420af78795766e33cdc172d8.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-167f3ec53d9e03735ec7c4f7c8e8b731122d5f99313a54f33b836069e6ea3c77.bin",
+          "download": "full-ea22e1ef08bcf3339c5d942e82dada7f06d748f08adfd286213cfc44df73a26e.bin"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "Obytný pokoj – opačný pohled",
+      "before": "preview-54775a25c6daec4472a0474a75c3e9b338a771af9c38db24153a34261ad9e674.bin",
+      "beforeDownload": "full-b20dcf92590c1d83c1b01d2f6e94be4d09ec1fa0a2fd502ea4cb7dc0b5897650.bin",
+      "thumbnail": "preview-5100efe723f77ac92d9ad17cdb080ba17312a7852abda430279b2949552a1434.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-6de0a4ead2ee1d5efc270299e96678f28202e5b5ae981a489aa9ad47917d2451.bin",
+          "download": "full-5ce1b9e40795ecc7107d7626e2cc2ef61c6183c557c079dba5f211377fadb36a.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-ba49543f04957ae345646a3dadf11d81846d8cd84d251f33b26bb64ca1aa74b9.bin",
+          "download": "full-86c3f3754a109302fb2c93f00dc127e16046cf75e246711611a62e50df68feeb.bin"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "Příprava kuchyně – druhý pohled",
+      "before": "preview-aac400510edc980282c84b0aae7e7c926b5d832a68e77209b2c96fac953b43dc.bin",
+      "beforeDownload": "full-cb929cbc71e277830db8821a38a03029ea395a84860321f81f95780825a4011c.bin",
+      "thumbnail": "preview-4362df435e8b132fe44832cfe74d5a88c1baed881dc787d11c1037efd2669fc1.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-aac400510edc980282c84b0aae7e7c926b5d832a68e77209b2c96fac953b43dc.bin",
+          "download": "full-4c726c7b997ffb906b758eac2bea1964f29a001c2986b07dcc610f5fa8c67e1e.bin"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "title": "Terasa z obytného pokoje",
+      "before": "preview-57c36a68c69fce340cdfc3a00007809b41e4e5ddb766e43bc220977027b7ebf5.bin",
+      "beforeDownload": "full-365f5cde5971a83308dcb4e7756de06d95e99c9734ef27b63b5f28efd3b03966.bin",
+      "thumbnail": "preview-2df56749758c82400a911fc721de6f50ae46a33a034073a1c623c8608b5d9b0e.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-889b30c828465c0083d10c42845d8047975b94326891f0389da4c2fb1355842e.bin",
+          "download": "full-5a5317c57f1e7e4776781bf0612444a9e0b3243a66d9c896e32fda50d6022071.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-2b08114c46586690c29370c78aac4241daa28ebb64ceaa520e8ade591d73657d.bin",
+          "download": "full-fa85cadd84563b5216555b838d55ea32e2b5099676f50e6e6f0aa0f29be23c9a.bin"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "title": "Vstupní prostor",
+      "before": "preview-1f48b01a8d61bddf7552d5ae1477f0d3d8ed352db786f6140ffb970bcb242cc6.bin",
+      "beforeDownload": "full-85631b9f3f02c4c37f61da417ac294d7c7ac14f3516016ff10a8a98af5325b87.bin",
+      "thumbnail": "preview-cf7e183edafb872a1d7ea87e0fb09739092b7f0a1e1fd4e31dfabc129138e970.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-1f48b01a8d61bddf7552d5ae1477f0d3d8ed352db786f6140ffb970bcb242cc6.bin",
+          "download": "full-a66b69e713c18c386ea9b9d4b497653336b6131ee7f52fa0bda6732f65c17392.bin"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "title": "Chodba a schodiště",
+      "before": "preview-2e10d61cd989ea6107938432cd1e2c9dcd8c199e97f31ac9a622e779911d40c6.bin",
+      "beforeDownload": "full-6039f3ab515a207dd508b1895e2194950758d2ab630ec263725450e673140275.bin",
+      "thumbnail": "preview-a6438ebe5d7106a0fc56a787bac27661c2793a61f5328553dc331458149b03e9.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-2e10d61cd989ea6107938432cd1e2c9dcd8c199e97f31ac9a622e779911d40c6.bin",
+          "download": "full-08b86c8820d3a1cb08d23b41a42c18e2b3f34339591ac5128eafb6d4d9a39d6d.bin"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "Koupelna s vanou",
+      "before": "preview-69ab03af1f5cda3c1d4a98b19955aa72f925a810d97c3a89f5ff25691985136e.bin",
+      "beforeDownload": "full-ec96183ce004725a53ee59d6f6bb7aee452defad2b1be9f836583c1c440605e5.bin",
+      "thumbnail": "preview-35b562f418b450692dd669dbe95fb9709c440a742f6709c748047f46dc9604d5.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-69ab03af1f5cda3c1d4a98b19955aa72f925a810d97c3a89f5ff25691985136e.bin",
+          "download": "full-a031eb0c2d9b29f17e5bc21698865c2dfa73902ad24a2d736db97867dd12c5ae.bin"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Koupelna s vanou – detail",
+      "before": "preview-f546d7dc92296f73bfcd2a3e9245de481ceaa804a88891a177ab8a6cee682f42.bin",
+      "beforeDownload": "full-25b513f2974a91f56b25f36b3aa0f68d4dadee0bec0d869b5204b1c1ced83006.bin",
+      "thumbnail": "preview-bd9f11a24a8c1cd631ee820579390ff1ea6758a39aca191445b4e7ecdb434515.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-f546d7dc92296f73bfcd2a3e9245de481ceaa804a88891a177ab8a6cee682f42.bin",
+          "download": "full-0db48846c1bfa59668ae749957704084b7f8ec6ed9879e8ed93807703d9156d8.bin"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "Schodiště a okno",
+      "before": "preview-d01aee0f50c479b6dcdf0e4465e21b166effa1912132ca77322157d071a8e7b8.bin",
+      "beforeDownload": "full-a7ea09ac0646b3aacc4ff5eefa3a790ea5bd8288cb3c626f6beb7af2528f4a5a.bin",
+      "thumbnail": "preview-8312bb98ea767dd0976beee261940778677d6ec445cb934280f89a9c9034fc99.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-d01aee0f50c479b6dcdf0e4465e21b166effa1912132ca77322157d071a8e7b8.bin",
+          "download": "full-ea613d8d8f107e294882d8857f8c25d0247fa61c2a96081568da9c613e039dfc.bin"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "Pokoj se dvěma okny",
+      "before": "preview-a5e0ddda551dd33033f0d4b4981056eb02d8976606a226967057ccc2347c1451.bin",
+      "beforeDownload": "full-10ab106668b8df1a801c4263770edc1b9dea06655a37def201d70f2191ba6044.bin",
+      "thumbnail": "preview-5eb6484c1185ae7b96c13a2175b2387d11115ff50aeeefc8607474a7d928bfa4.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-a5e0ddda551dd33033f0d4b4981056eb02d8976606a226967057ccc2347c1451.bin",
+          "download": "full-981f5f087595374cefb3b93a39f6eee1afdd4e9a42ad0ff27868685cd83693da.bin"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "Pokoj – pohled ke dveřím",
+      "before": "preview-d904e0d16c88bd569fbb67d2ca7cb7cad83622bd294826c6b00e331a2e493bda.bin",
+      "beforeDownload": "full-a2f6628ff7471fbdacf6294bd7c7c62488a5308d7b68fec3090a42c5c8fd9eaa.bin",
+      "thumbnail": "preview-aa0e7539d2f1ffe37ce7d9f761a241e0e2aca42d01e951dc8f2f3d1316f5705a.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-d904e0d16c88bd569fbb67d2ca7cb7cad83622bd294826c6b00e331a2e493bda.bin",
+          "download": "full-03206e57c549812e674b1bac24969bd32c52e23af3c69fcf12e4c95d0d7bdba7.bin"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "Koupelna se sprchou",
+      "before": "preview-367e0d5a4c15ff1f4c60a44ee4b64139f2f67e39fbc23a5e9c832f823d5b26cf.bin",
+      "beforeDownload": "full-a2b80d5a9dbc684db3508b8c7b162ed22f9227f1e55a8957d90ab0b16fe37699.bin",
+      "thumbnail": "preview-7092088cee56d5144fc70ce494ac0100eab49d8bc139b83ef9de44a557b9f85a.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-367e0d5a4c15ff1f4c60a44ee4b64139f2f67e39fbc23a5e9c832f823d5b26cf.bin",
+          "download": "full-cb94fcca061fa21e002ac0dedc92356822d4c8653059522631616eb0fbf2e477.bin"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "Sprchový kout",
+      "before": "preview-19aa90c6bdfbbc89191dddda1d34b07091fbbc5223fbdaf070cf71799039fed5.bin",
+      "beforeDownload": "full-5073944e4a223f1d509eec733f49c90d80faf58873e58c4c4f236e6bf8abd98f.bin",
+      "thumbnail": "preview-b3f89cbd9aa8de6b12fb67fb7ca040742305652acaaa754c1cd5258567f21191.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-19aa90c6bdfbbc89191dddda1d34b07091fbbc5223fbdaf070cf71799039fed5.bin",
+          "download": "full-4900ad6b6b675c39cfbe875ad4884f39be14ab76dd6e139c2e6d0c08356e49c6.bin"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "Pokoj pod stropními trámy",
+      "before": "preview-94327f29b27d9f26a99725a51d126c27056522fc287f0e299ea67d6cfe43940c.bin",
+      "beforeDownload": "full-4525b317269be395da3c076551e7f451f67614a73385c31fa681ff0338040dd4.bin",
+      "thumbnail": "preview-63a224750d822d7983b0f78bfb44d6355d08038d4fc0f66b6c18032b7e2f0b18.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-94327f29b27d9f26a99725a51d126c27056522fc287f0e299ea67d6cfe43940c.bin",
+          "download": "full-cfa0a5b4a756eadc83a32d6351005122a2cbb65cc206f762336b8fffd59547e5.bin"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "Pokoj pod trámy – druhý pohled",
+      "before": "preview-1029813c544b915d33bc9d97723bc5a2c909d0c9d93a51c7bb04af8efe562587.bin",
+      "beforeDownload": "full-823cdf32a5b8055629991df9b9f9c6d348d75c3ac26510eba8d4bbfb054020c8.bin",
+      "thumbnail": "preview-0edb72b7775ea8c374b548032850c5bbb16b270c5a7f14e9811b09dd38ab6fc9.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-1029813c544b915d33bc9d97723bc5a2c909d0c9d93a51c7bb04af8efe562587.bin",
+          "download": "full-46684ce066edea1df312ff09dec840f7d21432542076bb1fef5a747e0b9f81c7.bin"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "Prostor pod šikminou",
+      "before": "preview-4447de30c5350d6d3a0c83ca58ce14525631fe9c833f359e6fb4ca43c4665a99.bin",
+      "beforeDownload": "full-73615d7313022887a408b2be0701669a10a26d2bb450cce05b576e7ab9a80b9f.bin",
+      "thumbnail": "preview-d530d007d18bf294cf51df1ff346fc8dbdbcd9377bf3d7ff3770f0136de5e619.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-4447de30c5350d6d3a0c83ca58ce14525631fe9c833f359e6fb4ca43c4665a99.bin",
+          "download": "full-067ca39fc8fdb58b04a1248a94808291f831b3635882717f8debf98b076a7cae.bin"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "Pokoj se dvěma okny",
+      "before": "preview-39858d42ba8a061d914564e5330075466a1e5857b433f686deadc73eaac8443a.bin",
+      "beforeDownload": "full-feeb945366744e633c1ddf6402fec6f4020810a58061c45c1428485ca47b95f0.bin",
+      "thumbnail": "preview-c4503859e0461c1eac84596d97b573f2e24383c05a6017fd85339361add61a7f.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-39858d42ba8a061d914564e5330075466a1e5857b433f686deadc73eaac8443a.bin",
+          "download": "full-15e55b966db32209be5a7706c6176a61046e366652d54dbb48b902ff4f67841a.bin"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "Úzký pokoj",
+      "before": "preview-d630a253bc57249eb9c48bdefe66b0c8b1ba8aa83bc6757c2205c9b16971c1c6.bin",
+      "beforeDownload": "full-784b9fbd5b52fba1bdf06230983f3777578e5b00e6652d8261f015ec548933f9.bin",
+      "thumbnail": "preview-359c5a19b74a5ee4aa0cd6d5021593d8dbd2217ae83c6889d279721d3208d99e.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-87c062c44cd06469c147ebd35571424b19187c48ac35832479e099705ffa0f37.bin",
+          "download": "full-2c6b485fa98741539ac39e8cb6493ea1bc181529f9fcc64312316daae700741a.bin"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "title": "Schodišťová podesta",
+      "before": "preview-16e6f12c86dcccaa968d05c044214291a4c377905202a3bef18ca9d628fde7eb.bin",
+      "beforeDownload": "full-fde1f7de88bf834fcf0cb8e9bf8ab8b54db41744c2dfd27cc25a869102360a22.bin",
+      "thumbnail": "preview-3da969c6476e7e7b28d837ec88e7e7559a308a4ce429e41ea7f058d9871d7c9f.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-c8f4fbd4255bb69d1be7f13e2a272218280923ffc2f84713c497db0e02519a85.bin",
+          "download": "full-be560597134c41d2e32202a73f36dfbc230ef28d44182ece43bf24272c821c2c.bin"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "title": "Podesta a zábradlí",
+      "before": "preview-bb79bc45bad8c6c02a6a598bfee0e0c349ec825f79d0bd66f7ef84add636b406.bin",
+      "beforeDownload": "full-aa437d03b8efa4756a746568ae030bf0d7338b683b502bca5fd9d8ce622dc83d.bin",
+      "thumbnail": "preview-559a0ed768699d4076a2b1c0349dddd0b16c8bfd361b18a75956e83ad01c0e9f.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-bb79bc45bad8c6c02a6a598bfee0e0c349ec825f79d0bd66f7ef84add636b406.bin",
+          "download": "full-ce57e3cff896fd0361c68df1ab86fb8c47eb6f2278146fbb0a8b5f884f093ade.bin"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "title": "Prázdná garáž",
+      "before": "preview-07a8795cb9f0654d8f17d646a2f5d159d15996fd538020d1864236c2a4610cfd.bin",
+      "beforeDownload": "full-5b1c90d31a5bbf1ceeac1f22d48cb897bd6ce551a31de764e1a3a8886521dddc.bin",
+      "thumbnail": "preview-ee13d10f13888b6fa791e02f0df8163f9a2efc7df49b597bad105516b66a4a9e.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-37f1ba78aea8d0648916aa62af600c55aaedbce25f1b75c747760550d5209736.bin",
+          "download": "full-5ee89605bcdc3637e0d2950f7f0e6d68e42d5a64c941c2a692fbaa45f2aad42c.bin"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "title": "Garáž s autem – vizualizace",
+      "before": "preview-07a8795cb9f0654d8f17d646a2f5d159d15996fd538020d1864236c2a4610cfd.bin",
+      "beforeDownload": "full-5b1c90d31a5bbf1ceeac1f22d48cb897bd6ce551a31de764e1a3a8886521dddc.bin",
+      "thumbnail": "preview-4fd1eeea0a7a955b23dabfc8dd09b4712f879d9b3140a73f235604bec2890daa.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-1d179f96afcd8106b82cad79056e263dc3464945404f5ceb88742c5e495213fc.bin",
+          "download": "full-ca1aa1886af0549adeb2106ea1ac978c522236ad27fe77909c0903647d1e6a8b.bin"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "title": "Dům z ulice – bližší pohled",
+      "before": "preview-ed33ae796da9f91793c892400f5e98c9c009701c1b9342bd8f0f92cd4d039c88.bin",
+      "beforeDownload": "full-dca03a73502ccf24f83a457abcf8a342b56d8cca4079d7d0de82033ebad9a40e.bin",
+      "thumbnail": "preview-d0169665d829936751c2260afce3b705125e07f67fff0c4aa3acf75391e52951.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-b93a7751e596b2f9c3559a331d270289e52294d5c44a3fa5cdedff5781c5bd66.bin",
+          "download": "full-8df6d2e54c7f4178ab0d44f03052ec9d8d60ca16edba8ef718ab2e3f289cbcb0.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-5dc53b323d02241f0aeca49dadfaee931214e3267ff075d864f78bfa926f77fb.bin",
+          "download": "full-6bf003ce89351a9a1e3f2a63de9aab7eab5dd248514e0b2a688b1d719cbb5c9d.bin"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "title": "Terasa a dům ze vzduchu",
+      "before": "preview-da10b1e0341541e3da98f07747da27168317136c43501cc7eb9bcca587b44ec8.bin",
+      "beforeDownload": "full-e94439aae686a45b3f250af9fec58a3bf1f5f051e940a55ee8cd119de99d8152.bin",
+      "thumbnail": "preview-aaa129b37482072f9d601edc2c7e5239c705572fc0124c2bbe42ba9d060e0b7b.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-8a4a4f0edce8f43b0c865e4c05ca32da5f26a3d0cf78213bca72477b3b3a5e32.bin",
+          "download": "full-6310d57d6a13e3c08c13cbcec770e99574a80ad7838be8e41b6b59d9a1e40313.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-0df0d0d3f5d1a94326d2ec5dfcc380812732d2d7824280837fdfc4f37cee56ff.bin",
+          "download": "full-acbad30210208b10e2e642c1a74f061dbf26e6f2c6b8fdb950d585720c85efed.bin"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "title": "Širší okolí – označené body",
+      "before": "preview-42d35e3d6b7253792b20d794e18c07365fecd6e58533c73e8969cf08deeecf64.bin",
+      "beforeDownload": "full-d97717bccc1f8732ed2e9c36debf72d2f4bc1fec812dc157bc7d157ffb324745.bin",
+      "thumbnail": "preview-3d8631e42bf056960184f37a709387265e2fddce67f9ba963582e820b6a0351d.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · předchozí označení",
+          "image": "preview-fa85e5d87030bfd28de5aecc81edcef1f9add9486a5a6db4237cfdf3b05999fb.bin",
+          "download": "full-a82a503b9cdad40c45bf83989168af9c64d07592332624dc252bd3a322f95f69.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-1419443a95519672b4681ebbcf185d9eb06d5bc21b912c602e1f7dcecc369d9d.bin",
+          "download": "full-9b37cc81e18270d2f5418fdc6662d74a031a3479d3a62762463a4e6a52b83110.bin"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "title": "Sportoviště a pumptrack",
+      "before": "preview-d7d00402f214e0d26c2acb3975aba899aafa843820793af4610cf322205d3dfa.bin",
+      "beforeDownload": "full-9274fee69f4f3214fe14332286c679efe504afa1ad66c4b9d574fd54ed9c36c5.bin",
+      "thumbnail": "preview-0d1d73e00f47b043b8ac09a4c6edecd622c8c3ba59cd3bb03441a451ea9fd3c0.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-5fd4ea2008cb553837e3f009209296608f3818ec7b3bc2c80e505f0ad898ecd3.bin",
+          "download": "full-b0b87a4bdab7932d22d9074297328f8deea536d784b18463b4c9d30a74daafc5.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-95b852f9d49d43052f14e12291da897ae113c8e18bae46aba7ba5dd5ea8e5080.bin",
+          "download": "full-30df3e728957250ddc530e64eae9298dac3bb4b55f8e7d57d0ed4463d1705ef6.bin"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "title": "Vodní plocha a stromy",
+      "before": "preview-ef41d60b70a3ae28d029499a2c6d1118a8f6f8354bc6d9cbb81da213053be487.bin",
+      "beforeDownload": "full-706b850d70f2186a3be70b60d70c002831a55226ec7b253630b9fd26060218d7.bin",
+      "thumbnail": "preview-f958d7ffc27710feef376b41209899ad98eb214105624a829c92fb97f6e88a83.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-d94c17a7a53062c2e9797c5cd7ba442aa8efbea981bff6eb30a7b64b2795893f.bin",
+          "download": "full-1558ab800f6fbc2ac2ec8caac6de95099a5e062b0e8514c53f55ffdf5f706a24.bin"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "title": "Obytný pokoj – dvě okna",
+      "before": "preview-b020a16b91f319fa791231f93b59acdc9bdf8f0f3987ccec3394022c5e0b6521.bin",
+      "beforeDownload": "full-d7485696327411bb48acb2dfd3d6fd31a9707391e3f368466eb7f8785a182280.bin",
+      "thumbnail": "preview-6b23bb276ccc12ade6034e4c99a845df870494f2c743dae9691b63b0fcd6cb6e.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-b020a16b91f319fa791231f93b59acdc9bdf8f0f3987ccec3394022c5e0b6521.bin",
+          "download": "full-2d6aec432587ae459099d12a56aea7c295bdc880c184d626e4a264a7f9ff84d3.bin"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "title": "Příprava kuchyně – detail",
+      "before": "preview-afe8aae55e8a352654018f9a560bbcc83dbc1657a7d3b9b573eb13b30b64d287.bin",
+      "beforeDownload": "full-7ade2bc1c5c78e4ae8eac8e0ea9702bf0cf1d7baeca5f19e3bb94e039a13a144.bin",
+      "thumbnail": "preview-a4e7236bc272171b0a82925768720d5de552a44d854a2eb4f00f87571c649b36.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-afe8aae55e8a352654018f9a560bbcc83dbc1657a7d3b9b573eb13b30b64d287.bin",
+          "download": "full-835a9d94350e0e4e6d63753237de203f5c7b8b0219d613c13becf7158945cea3.bin"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "title": "Průchod u kuchyně",
+      "before": "preview-0a86e3ee6a5a455371880cd08fcd8d37a1c010990a166872cf3de90826301398.bin",
+      "beforeDownload": "full-de9bb6cbf14f530404580393abb336bc1866b5871a6e6c77145c3525db7ec299.bin",
+      "thumbnail": "preview-c2f654f557ebaf69e52c8a1ab83a8a83272210142de34f7a1a6618c5571860f8.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-0a86e3ee6a5a455371880cd08fcd8d37a1c010990a166872cf3de90826301398.bin",
+          "download": "full-24479a3b6843339588d7433004b8b7cb5c9a4238cdff3247c84c10edd68827a5.bin"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "title": "Průhled chodbou",
+      "before": "preview-d9eb5abced6150ba5ec3bfbb5535c238e0f477fd7130261a148bbbe3556e6076.bin",
+      "beforeDownload": "full-a5c0891fb59b7ab49bac9423e65b4d993c0b96025a02354605aec2c750e0549e.bin",
+      "thumbnail": "preview-a172350f477fa714e18cc536dfb21f55e99bbe66984ce54538416d94b8224e66.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-d9eb5abced6150ba5ec3bfbb5535c238e0f477fd7130261a148bbbe3556e6076.bin",
+          "download": "full-4d4d38bb877f8cd94e41d7b1aca2ef7dd2e435d6af0b1cc4cf53fc082d02111b.bin"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "title": "Chodba s podlahovým poklopem",
+      "before": "preview-a2a7235ec67a98145c35d2d39c515a036e4be48c524d89e7843c2e08d9a02f21.bin",
+      "beforeDownload": "full-2e2c77b8bc7a319897b2d8315c0562d9330205e3741f90613ec25967fb126d8a.bin",
+      "thumbnail": "preview-7002de5eb09e481ee90a7a471595e42dbfe75418d407bdbfe05ccab98e76e742.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-a2a7235ec67a98145c35d2d39c515a036e4be48c524d89e7843c2e08d9a02f21.bin",
+          "download": "full-fb30dd1dae1c0682771c7b369650064f77b1fb6a88f8c57787592ee5c60c5249.bin"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "title": "Průchod s nedokončeným ostěním",
+      "before": "preview-d27d6fcef69a2bf89731be1446fe869c91df2bfb63d8806254ae399b63d132c6.bin",
+      "beforeDownload": "full-c523650f9000429de798f657f161440be8a22596b8571198adc392c5ade5b5e0.bin",
+      "thumbnail": "preview-c7efdd68892cbb9780e10425a0c07632a3d54541f414289a0865ba254240eb2c.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-d27d6fcef69a2bf89731be1446fe869c91df2bfb63d8806254ae399b63d132c6.bin",
+          "download": "full-e980151f95ec4da037d5ddcd614387d26f8b5062e2844135bba3c5d8f8b7a6a4.bin"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "title": "Koupelna – umyvadlo a zrcadlo",
+      "before": "preview-63c2c3638cab2dd9256535c3ca32e7f2003bf01d12a605eefd6cfb8b8e98caee.bin",
+      "beforeDownload": "full-47ffaa60afa42768628e23372e6ca28701bdb337c48814168960a93ccc55a050.bin",
+      "thumbnail": "preview-239afe65ff5947c28cf74e4af307e0fe8d0bef3ee3d174a663ec0ef430b9c514.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-63c2c3638cab2dd9256535c3ca32e7f2003bf01d12a605eefd6cfb8b8e98caee.bin",
+          "download": "full-065ba2bdce05d12b95eadad3c1f9bcc7560d879beb031807e4c9d05d0ba08749.bin"
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "title": "Pohled mezi dvěma dveřmi",
+      "before": "preview-c937206b254c626bde24b7a9128ddad8cd1caf8058b2e94e78118b400dcd3e35.bin",
+      "beforeDownload": "full-5946e28dec1261c6fe5dc790610f16bda6b5c21159aa277d93ac5f50232a450b.bin",
+      "thumbnail": "preview-fc4004e7b1358f23b61febbb0970f42ebdd0c8b543246e7cf0bff1b9f51849d1.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-c937206b254c626bde24b7a9128ddad8cd1caf8058b2e94e78118b400dcd3e35.bin",
+          "download": "full-f088f8bc6e088d8b4d6c1f3c4ef1ef463d6114c86b9e607028f9b3d49f57cab9.bin"
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "title": "Pokoj se stupněm u dveří",
+      "before": "preview-6f3d41bd90205e4ea8f3ddf4d0bda69679ae600c75a0bf51ae4863b168eccd14.bin",
+      "beforeDownload": "full-03778f650cfc1e629d3d93e5c26329a6f6cac7084805db068adb117ee6ae1317.bin",
+      "thumbnail": "preview-7ed84a0bcb73b75218f2d9a0dd175e7468aab1c691782ba026f0a6047b83fdcc.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-6f3d41bd90205e4ea8f3ddf4d0bda69679ae600c75a0bf51ae4863b168eccd14.bin",
+          "download": "full-bbea3d2ae08460820655852be357d8ae14e400d1bc7bac0c4cf70686b9f1d9d2.bin"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "title": "Úzký pokoj – opačný pohled",
+      "before": "preview-ae3cd41563d9f1c88388c39dd3709dff5154d2110319125b3ca59165aca58b43.bin",
+      "beforeDownload": "full-a0fe9d970220117f0a4267eb96ae95e65b6e4e62dffa264b34bb7bdae240e5c8.bin",
+      "thumbnail": "preview-f8a9f454869519bf43b8146274501d66c912f27b13a9831f2a4687e31966d8f0.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-e1bcb28b407be371efb6dffb0ea566565399a3fbfb47ee49fceb99bc6f59ac5d.bin",
+          "download": "full-175f53360a852dd0325d7d984a5ba1774f376ef724409c527813c993820ec440.bin"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "title": "Dům a vjezd zepředu",
+      "before": "preview-459bf551e4374224515afeffef76eaa5a33d264fae4256f1217b6f4cc575ba8d.bin",
+      "beforeDownload": "full-d9149eb33e089e380470eb3b185b370247fea7b66db2224633d76a4a0bb4fd56.bin",
+      "thumbnail": "preview-9fb34a72616559a517e47e38c1d65ffd76202bd43c85f7b2ba7eb529f036d6dc.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-439674c1020755e4f7177350d12f99d40eb3f3c9268a8cd955a28cbfbaf04bf0.bin",
+          "download": "full-2fddf033be27880404e34ee62fb26fac6050eb5a742aa28bb8a57b9c61699fcc.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-fcc745e05490746793ef75f19532b1bc2cab0d0d50791db7a2f3499629b91a60.bin",
+          "download": "full-8c0bfaf20f5ee1c85ffa63db4ffecf909d2bb5631ed315a08546a7b0ce9b13a3.bin"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "title": "Dům šikmo z ulice",
+      "before": "preview-1c58360ef334c3b6c9b51a98aeb826544e2c682c2d627ddb30f1370b2dd518f4.bin",
+      "beforeDownload": "full-b8c727172617ef5227cfe8827ea6f13dec125cfb77d24b907902ed1ae8a737ea.bin",
+      "thumbnail": "preview-450c537c2876131d57c903c6f33b180921ca76aaca7d7caddc9d83abc08b6b95.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-be1e9766045f476f3486795d71e33ff65253cfcc49ada76ae8c9151783adec53.bin",
+          "download": "full-59d266ed6043a0e7f157dd0e2bb2b6bfff48aaac3cad7699bbbe1b848250a7c0.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-2f4d884d6fc689761786167ef889b9942110068eef684c1983df7e27f35642af.bin",
+          "download": "full-7a020361278fe5f5ce63b208be4af95e3d634446da0501da0c131448207041ed.bin"
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "title": "Zadní fasáda a terasa",
+      "before": "preview-b0fe7c177ece68ccba0d2291af4e0041ec4827bbcfa411a2923c4ca0b6f9f688.bin",
+      "beforeDownload": "full-362dab35b74e360f96e9f89febd0dfaea771459f3d45e314af7c5e5d7ccd98bd.bin",
+      "thumbnail": "preview-0e63ec73a0a5a3447405e5cca811a1bdb418881f5a09ebcd39066efd8b0c1c02.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-5f176ed201c54766a1839a6ebec9cb0f381b41642261a18ce0553940d600c347.bin",
+          "download": "full-bc4facc70eee35332e424349d20038bd28026ffb3e3ae3924861550ba6d36545.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-61c3d489e656be7d90a693fc6ca3c015009cb8a459aa85b0e10571415a056b69.bin",
+          "download": "full-3447fa7d3b46854e4413c06e3aa5c7d45e591fadf59b187fa7db049c9b1f7336.bin"
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "title": "Střecha domu a ulice",
+      "before": "preview-09608d476512ab443caf88d8a71f557a69c4c81107bce36864d60e882326dec9.bin",
+      "beforeDownload": "full-345d4e7c5402d41c82bca35e64bb7d6e83d819f1fbedcf7ab96b4b6c48a3e3b5.bin",
+      "thumbnail": "preview-9c264e34d2bf77f36de2ba1fa11fbd0beeeffea29a1b83bbd959979b44a5ac61.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-e8051682b4a5b91e06d7798f6e49821bb2c8e8ccca1a601c12daee170c0b96fb.bin",
+          "download": "full-6261e144d39580777b20329f7b9c485f2b8393ad753e02d7725deb5e82f78462.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-e94870c3ebd9a51302bbc8d11af3e7ec41c77420359f5bc3d61937be3298352d.bin",
+          "download": "full-5d6e76562bdebe17e994e54590bc431062002a23a4919cbdd6e03bb9850105e4.bin"
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "title": "Dům v kontextu čtvrti",
+      "before": "preview-db20e0812653b8fc47e9c9b520d2a11ba41ead0bc4e52d5ec08b9fa04f8966ad.bin",
+      "beforeDownload": "full-b43f0dcf44484671ab80debb5a6c52e5cd8ce7614d3ae3495478eabf3c1cb6cb.bin",
+      "thumbnail": "preview-50423c332f7b4b639e09d29db993f32ffdc75786dc48224f07a9d4bcb4e79fca.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-41d57e37ecaef9e264a1ae551b09aa167e1930d8ad43b5d1a7950335f24a340f.bin",
+          "download": "full-c51bda6d38f7cdc5522d1bb09fff3e8e9ee995579577940e61628b1132c60e91.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-18c98bb907d93bba163f41715d8324fa55ce2487a2f59eea4e667b4faa9ee79f.bin",
+          "download": "full-7b67800c3558b1cce62f0e7fe47febcef1fff13676989f74b87ffeba4b6ce0ec.bin"
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "title": "Dům šikmo z ulice",
+      "before": "preview-bd6fabca82beb203e5e05a871ef6b9d047d7c057ba6603b64f6e6a5dee0688e3.bin",
+      "beforeDownload": "full-b65c7d50b8734ebd6801341f2089e7a1eb05fb4399eaaa6fe2fdb141c151c363.bin",
+      "thumbnail": "preview-5e5b56bda524677cec850df30e765e0b456616e7a5cd067a46215e2f068c0704.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-b14eaace2a6ea26d1dc0ccdae39add8b4346314114c613e773e23cc6ed1f6f30.bin",
+          "download": "full-72ac6acddefbc05c250190933ce46e494eb7420c29328e67d60762df79a7642d.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-613676381242ce4a74211e162f65948403316be94369a60dc2e0931b19eb2406.bin",
+          "download": "full-c84aed0b94f4a69cde2b9353e100fbc4e21c7df12e2c6fc640ac2a0b66d553b1.bin"
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "title": "Dům z dalšího úhlu",
+      "before": "preview-3457c4cb4b4c8200e5c88195bf910cf65a608d84f188a02b64ed3f0e7f135c3c.bin",
+      "beforeDownload": "full-d41f0d0c90022f723e8ec5fb77b16a15afff81a04db043071e2d96a1d85a847c.bin",
+      "thumbnail": "preview-c0c00a500964fe9e67c8398e0848fb0c749dfec9c35cd88b2bb30a2f01bb89f6.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-1487238f7765c489e488ad1c3af7b38ddb8f19af5d63a6cea6eaee2b7407ae6c.bin",
+          "download": "full-cbb057428dc2dc89082847d71ea54ccf65b68a54506a5152a8869b78ee93cd65.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-8dc9b381cd984b7932fa0f7826b85039b4eb722e49f06a607a7d922136a8049d.bin",
+          "download": "full-259955878bef6f0c2546c8d8a0c8a537b5aee483093ba31ed018bdb608cdc2bb.bin"
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "title": "Sousední pozemek a dům",
+      "before": "preview-ab837929c658597b60c842f675f192df4cbca502c1f153165c9105fffb7bd27d.bin",
+      "beforeDownload": "full-fda0837bfad6746c1d5f7e505c0b7d848c2540b89a75e5f78b127b499a7e95be.bin",
+      "thumbnail": "preview-9bf161e4ff8f7e589febeee2b06d69ea27ee9b2bb8581076527ae1fa56ea17f0.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-6a441c4fe4a47e4f75286947deb42af83c3eee06ba5c43b5c29ff5b323b66e67.bin",
+          "download": "full-2c739203591fef73488eb796fa02ebee8d0d174ad4692fc00f4bc1f3111c80d5.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-a1f38da94a5e8bfab07aec6b87f9902efd6a71b501b3874bce41597858fb932d.bin",
+          "download": "full-12a39a2b813475b93afcb28a1104b81b8ce45841409282b76e5bd64ee05bfb88.bin"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "title": "Sousední pozemek – celkový pohled",
+      "before": "preview-e6974611ac2ec105faecbea7f1b58f828d3f6f9746d7ddef376a5febf6cf6bb4.bin",
+      "beforeDownload": "full-6985e64008088141fda8c2b4e45fd49d3953075d48733701220be1752d1f5b06.bin",
+      "thumbnail": "preview-81faaf5d33721695920d407c491033f252283bc99b34f4a75d07738163ac2bd5.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-4ea923405637323c49526fe9fcdeec4b00c5d3100276b677a5acb102e7943bc4.bin",
+          "download": "full-c3838bbc4028eb340668dfcfe11c9ea47a1f0ea6bc7d2ae8fe3b924cd5b74d1f.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-2db53374f23d9ff8b7eb156d8b29fce2a2e2bc607b4de563ff2ad8d70e74faf3.bin",
+          "download": "full-cd2db76d99a7c7b64b5b1e877047a87a7559820d5469c61a4326602b5ce5da9c.bin"
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "title": "Ulice podél sousedního pozemku",
+      "before": "preview-41b021a9f5a00fbb15ae9acab9f9e2e54c4c8abf16f422ffef176d4cd0b0cbc9.bin",
+      "beforeDownload": "full-c1d6a1d45585029111eecbd31fd78fdd271a68124bfaf673dc35666f58bb6f58.bin",
+      "thumbnail": "preview-5608086b70aeda743d06bae2ff970084eeded8f80e21862657eaca9ac8a9bd3f.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-02d2094d24f540f3529a8ed289bc32660935156138448c1566c2bd7641c44f21.bin",
+          "download": "full-fd98cf37205c9738e2c52e7bf041166372cab58b3fb3aafd06ce9126cad1e648.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-e516ef511d1040e1ee38e2424690a342c18fcc32740d46cb5066597b89c94597.bin",
+          "download": "full-1adbe468ae097d266346ae0100d41e47869b73855c0c0a255a95f453251a439b.bin"
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "title": "Dům a sousední pozemek",
+      "before": "preview-842b9baf0ebb22c334bd2a64eef3238238743746b683c52c489f7b3b0955c6d0.bin",
+      "beforeDownload": "full-5dac90e6ebf9b782e8b6c1b7017e03292453ea001364d10cb800894e83ff9265.bin",
+      "thumbnail": "preview-7ba40042020b7ef3abe4f0126ca984cfbd274e622627c64250bc0ca0eac4e78a.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-8e881d4298c46602a6dabcf245e9000836dbd59ee290fdfc03192bbf0578fced.bin",
+          "download": "full-796608dc3f1eb953cd4e0ee281992f70f8704b19d68a54bf0e235275327444fd.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-e9328a576a156709e057c7822ae3ef4acc8d2eed7790d1fe41aeb2d481a07070.bin",
+          "download": "full-f15f6c657c74c5b3a35ebb437df17418fdf1ebf929f8d310e599a294b1d86db3.bin"
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "title": "Ulice a okolní zahrady",
+      "before": "preview-cb7f341afed4396b5aebdf1ef4d9babad982604c71492d2bfa0df0b1035989d1.bin",
+      "beforeDownload": "full-102e44e10a6bf9bb924f7ba4b158d6f4983c92f791e895cf6ef329c5604e8c39.bin",
+      "thumbnail": "preview-5f773d08f50c83e84db5885e969d1e2f8393d519ca781cac904fe9057481ef56.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-ccb1a1a696acf2d49f2f9a8b5ad680cc9dbc77cccdb89c8ee46016bde6c415b5.bin",
+          "download": "full-02352bba887d2f3885ee2dcba7c5f6d8661ec2915a8ae1e31186e290bd3ff99e.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-e1e52dd455071dd3e55df39124ec2ee77a4b71303b3719d75ae0b2fdc8da9b89.bin",
+          "download": "full-a26e25a374fd195598bb4392d76e70e24024af924e109b52e76bb183075f6010.bin"
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "title": "Okolní zahrady – široký pohled",
+      "before": "preview-4b66dd15282d2eda1345ec0f16d5ff78166a92d948cb0c3bcc2b6f50846d6968.bin",
+      "beforeDownload": "full-07973e8b9cab6dedf66c24a0a2f00fa374934c0d8ea1995d3e5b11ed127c95fb.bin",
+      "thumbnail": "preview-3a752a8b3d833023170ceadcc95e88847ef1812c79fd8fcd0e104c05f4c7d4bf.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-50c6820c3ff8eb597097332ca43bd9a854651dee5222a0168c912a7d1d175b4d.bin",
+          "download": "full-158e0978d515f71fcd8308d17697915c0240e4f43c1ee124fc08531ffb557d7f.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-c97638f448220f5721a6016b79b6142d4eb64ab4c51411f8b5946574590ba67b.bin",
+          "download": "full-9841fa92dce5700437b394e9a296531d048403814d0eb9aafe4c4c63aa5de5d2.bin"
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "title": "Ulice v kontextu čtvrti",
+      "before": "preview-50a29140c4bbd56eb2182bdc78962305242583b485444c3c21515ca94cdab199.bin",
+      "beforeDownload": "full-6f85f752f94cf0f90817bd260cd465334aff6608ba01e2573e164d3152c86a08.bin",
+      "thumbnail": "preview-e2aaa15073457408326ca6e96a0f018e17c63d97951f6533cf5625971d114fd8.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-eb3953e19c0281d2cc672b76169548a9d31b8f6104290059686b601fa5596a0b.bin",
+          "download": "full-4c97af8a4f05e12db3dac7146e1b0ecbc6fce9558a188beaca642cbf5fd9ed85.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-4784085ea0b91de94eb9bbd85964c34d75545b2e780e04f32b42741af675666e.bin",
+          "download": "full-609f0452d516f19a579f1e8da98f4850a359151877baebd4d9970a9f746b630f.bin"
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "title": "Sportoviště a širší okolí",
+      "before": "preview-42d35e3d6b7253792b20d794e18c07365fecd6e58533c73e8969cf08deeecf64.bin",
+      "beforeDownload": "full-d97717bccc1f8732ed2e9c36debf72d2f4bc1fec812dc157bc7d157ffb324745.bin",
+      "thumbnail": "preview-a11c29552f2cf815b4316e36dc3598c6efefdee586ce7cec7102f30d85b65cbf.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-8923b7eed5e939ab547f75236d3555a37ac6f71f7682e26f2fc75dda01f47302.bin",
+          "download": "full-79a3422e033e0a885013b7e1b936e29dffae3971317ff15d302e88a2246f49aa.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-79ccdb7c32090795ee4fb445f73c1689c9ffe7662ecfaee1a59d127c7a8dc259.bin",
+          "download": "full-46271e5e11c38eb850b0ffd0ffed2c41a248b35e48e4a9e77ee565422d8d3e7e.bin"
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "title": "Široké panorama zástavby",
+      "before": "preview-7966be3630cf754882dbde5dc3d002ad00829da545e9925e9f2ff0437b6efabc.bin",
+      "beforeDownload": "full-281f8c6a430fcb43b6a14b961f95be9bae7189d4d703042a050896a7c91c905e.bin",
+      "thumbnail": "preview-115ac2f1a969a62a7a822867c47f21c7cf1b0a3df359088387e9282b515030ab.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-479ab88915930a1a0a90978ea35a591c9a126b9a34d66cc14099856e3c3f2a7c.bin",
+          "download": "full-a20885c95d1c9fb2423d679fc5104470d4da43a28daa03ba20d6004ee8d88848.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-4b9e80bcd36e07f15aa7f81bd906c99018a9bf850f1adf25f5158b3998e90e2e.bin",
+          "download": "full-d4fed7c2ae1fe1854189f2a5b3c6949a566c2c0ae2a5678fca8aa6d493526ec6.bin"
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "title": "Sídliště a nižší zástavba",
+      "before": "preview-946ba38062dd27110c720f25dcc15cf295b30b34b7d8ed43e9ea731168c55579.bin",
+      "beforeDownload": "full-546fd1e59ce87471dcc2c51e3e06183b7c9771885e6243c8d404874de58cc4ff.bin",
+      "thumbnail": "preview-d9d184a2b99bef6ce8f4a0d960e260583803662fe08b6762d4acd382298d706b.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-4e8a71909962ab09dd96f96bc20ce0ae9c76b0c4cad9e1f4c506f201ebc0e3a3.bin",
+          "download": "full-0029c14b1135baf3dda62324d10254776e957583599925ff588a8dcc0c26993b.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-3c71adad06a46143d404c8ea2e44cc8b925ef9ef7d8c9d739bb2578104476422.bin",
+          "download": "full-5910e15f6b8987019dd6a9195327e87f09dbfb00568edae893d484010ee36caa.bin"
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "title": "Vodní plocha – druhý pohled",
+      "before": "preview-1db1739ab26fe8b360dedcec83703b59a1913f621098d6b7f572ae450e68d2d3.bin",
+      "beforeDownload": "full-12b927e478516297cf46c5a838a4aacb5f89f48b18585bccca9ac46639c1d2e5.bin",
+      "thumbnail": "preview-2f9f3d80920d3595dd93a1d64993c9384a0a99148a72f7a5f41055381761a49a.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "image": "preview-ba29ad74f7e2c9413b5fb6ec22136ab944bac9f9b91334bcc57608f9f3b95161.bin",
+          "download": "full-fb89b8178e6f21ae3d627cbb6750c3b8e406f662ca8db5ca220866e2fd29b01a.bin"
+        }
+      ]
+    }
+  ]
+}
