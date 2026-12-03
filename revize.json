@@ -490,27 +490,22 @@
       "fileName": "27_DJI_20261201121156_0487_D_oznaceni.jpg"
     },
     {
-      "id": "29",
-      "title": "Sportoviště a pumptrack",
-      "before": "preview-d7d00402f214e0d26c2acb3975aba899aafa843820793af4610cf322205d3dfa.bin",
-      "beforeDownload": "full-9274fee69f4f3214fe14332286c679efe504afa1ad66c4b9d574fd54ed9c36c5.bin",
-      "thumbnail": "preview-0d1d73e00f47b043b8ac09a4c6edecd622c8c3ba59cd3bb03441a451ea9fd3c0.bin",
+      "id": "POI-METRO",
+      "title": "Metro Háje – 7 minut pěšky",
+      "presentation": "oznacene-okoli",
+      "before": "preview-b60300d6e2cabc03fb3a316390f686f872cd22c15ae9b00f467e6702245fe903.bin",
+      "beforeDownload": "full-5276221ecd580222183490595332e469748afa6e188f65f33b4d2446f27d0bd9.bin",
+      "thumbnail": "preview-8467a93b3f9aba7efa521388f2f454e4148bd14e29ee2a6bcbbe0bdf5f731ab1.bin",
       "versions": [
         {
           "revision": 1,
-          "label": "Verze 1 · před sněhem",
-          "image": "preview-5fd4ea2008cb553837e3f009209296608f3818ec7b3bc2c80e505f0ad898ecd3.bin",
-          "download": "full-b0b87a4bdab7932d22d9074297328f8deea536d784b18463b4c9d30a74daafc5.bin"
-        },
-        {
-          "revision": 2,
-          "label": "Verze 2 · aktuální",
-          "image": "preview-95b852f9d49d43052f14e12291da897ae113c8e18bae46aba7ba5dd5ea8e5080.bin",
-          "download": "full-30df3e728957250ddc530e64eae9298dac3bb4b55f8e7d57d0ed4463d1705ef6.bin"
+          "label": "Označená místa",
+          "image": "preview-70bd4afbb88d111cf4d9dd40e3b709a6e30f697c24bf3a96cd908422decc2680.bin",
+          "download": "full-1f8e0e146be532ab8e63ebeaf489620767ec37d7463747f3ce7001758f6dfd1e.bin"
         }
       ],
       "displayNumber": "28",
-      "fileName": "28_DJI_20261201121144_0485_D.jpg"
+      "fileName": "28_Metro-Haje-7-min-pesky.jpg"
     },
     {
       "id": "30",
@@ -1094,6 +1089,29 @@
       ],
       "displayNumber": "57",
       "fileName": "57_DJI_20261201125622_0504_D.jpg"
+    },
+    {
+      "id": "29",
+      "title": "Sportoviště a pumptrack",
+      "before": "preview-d7d00402f214e0d26c2acb3975aba899aafa843820793af4610cf322205d3dfa.bin",
+      "beforeDownload": "full-9274fee69f4f3214fe14332286c679efe504afa1ad66c4b9d574fd54ed9c36c5.bin",
+      "thumbnail": "preview-0d1d73e00f47b043b8ac09a4c6edecd622c8c3ba59cd3bb03441a451ea9fd3c0.bin",
+      "versions": [
+        {
+          "revision": 1,
+          "label": "Verze 1 · před sněhem",
+          "image": "preview-5fd4ea2008cb553837e3f009209296608f3818ec7b3bc2c80e505f0ad898ecd3.bin",
+          "download": "full-b0b87a4bdab7932d22d9074297328f8deea536d784b18463b4c9d30a74daafc5.bin"
+        },
+        {
+          "revision": 2,
+          "label": "Verze 2 · aktuální",
+          "image": "preview-95b852f9d49d43052f14e12291da897ae113c8e18bae46aba7ba5dd5ea8e5080.bin",
+          "download": "full-30df3e728957250ddc530e64eae9298dac3bb4b55f8e7d57d0ed4463d1705ef6.bin"
+        }
+      ],
+      "displayNumber": "58",
+      "fileName": "58_DJI_20261201121144_0485_D.jpg"
     },
     {
       "id": "V-0463",

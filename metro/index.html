@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Metro Háje – 7 minut pěšky · Reality Dufek &amp; Partneři</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;background:#f7f6f2;color:#182b25;font:16px/1.45 system-ui,sans-serif}
+    main{max-width:1500px;margin:auto;padding:clamp(16px,3vw,48px)}
+    header{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+    h1{font-size:clamp(23px,3vw,40px);margin:0;line-height:1.13}
+    p{margin:5px 0 0;color:#52605b}
+    a{display:inline-block;background:#235a46;color:white;text-decoration:none;font-weight:650;padding:11px 20px;border-radius:4px}
+    a:focus-visible{outline:3px solid #b88916;outline-offset:3px}
+    img{display:block;width:100%;height:auto;background:#e8e7e1}
+    [hidden]{display:none}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div><h1>Metro Háje – 7 minut pěšky</h1><p>Reality Dufek &amp; Partneři · JPG 6016 × 3384 px</p></div>
+      <a id="download" download="28_Metro-Haje-7-min-pesky.jpg" hidden>Stáhnout JPG ↓</a>
+    </header>
+    <p id="status" role="status">Načítám fotografii…</p>
+    <img id="photo" hidden width="6016" height="3384" alt="Zimní pohled z dronu s označenými věžemi Kupa, volnočasovým areálem Kupeckého a směrem k metru Háje. Pěšky od domu přibližně sedm minut.">
+  </main>
+  <script type="module">
+    const status = document.getElementById('status');
+    const secret = new URLSearchParams(location.hash.slice(1)).get('k') || '';
+    async function showPhoto() {
+      if (!/^[A-Za-z0-9_-]{43}$/.test(secret)) {
+        status.textContent = 'K otevření fotografie je potřeba celý sdílený odkaz.';
+        return;
+      }
+      const raw = Uint8Array.from(atob(secret.replaceAll('-', '+').replaceAll('_', '/')), c => c.charCodeAt(0));
+      const key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['decrypt']);
+      const name = 'foto-1f8e0e146be532ab8e63ebeaf489620767ec37d7463747f3ce7001758f6dfd1e.bin';
+      const response = await fetch(name);
+      if (!response.ok) throw Error();
+      const bytes = new Uint8Array(await response.arrayBuffer());
+      const clear = await crypto.subtle.decrypt({name:'AES-GCM', iv:bytes.subarray(0,12), additionalData:new TextEncoder().encode(name)}, key, bytes.subarray(12));
+      const url = URL.createObjectURL(new Blob([clear], {type:'image/jpeg'}));
+      const photo = document.getElementById('photo');
+      photo.src = url;
+      await photo.decode();
+      photo.hidden = false;
+      const link = document.getElementById('download');
+      link.href = url;
+      link.hidden = false;
+      status.hidden = true;
+    }
+    showPhoto().catch(() => { status.textContent = 'Fotografii se nepodařilo otevřít. Zkontrolujte celý odkaz a zkuste stránku načíst znovu.'; });
+  </script>
+</body>
+</html>

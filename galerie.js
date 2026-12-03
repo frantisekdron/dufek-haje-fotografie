@@ -64,7 +64,7 @@ async function unlockDownloadAll() {
   allLink.target = '_blank';
   allLink.rel = 'noopener noreferrer';
   allLink.removeAttribute('aria-disabled');
-  allLink.textContent = config.downloadIsPrevious ? 'Původní ZIP · 58 fotek' : 'Stáhnout vše';
+  allLink.textContent = config.downloadLabel || 'Stáhnout vše';
 }
 
 async function notesAPI(body) {
@@ -560,8 +560,8 @@ async function showSlide(selection, number) {
     pendingId = draft?.point && !draft?.points ? null : draft?.id || null;
     highlighted = null;
     const visualization = collectionOf(entry) === 'vizualizace';
-    el('leftTag').textContent = visualization ? 'Současný stav' : 'Před';
-    el('rightTag').textContent = visualization ? 'Podle studie' : 'Po';
+    el('leftTag').textContent = entry.presentation === 'oznacene-okoli' ? 'Bez popisků' : (visualization ? 'Současný stav' : 'Před');
+    el('rightTag').textContent = entry.presentation === 'oznacene-okoli' ? 'Označená místa' : (visualization ? 'Podle studie' : 'Po');
     el('before').src = before;
     el('before').alt = active.title + (visualization ? ' · současný stav' : ' · před úpravou');
     el('before').hidden = !afterFile;
@@ -579,7 +579,7 @@ async function showSlide(selection, number) {
     el('gallery-nav').hidden = el('workspace').hidden = false;
     el('vizualizace').hidden = false;
     selectionMode(false);
-    split(33);
+    split(entry.presentation === 'oznacene-okoli' ? 0 : 33);
     markActive();
     setVersions();
     renderPointDrafts();
@@ -667,7 +667,10 @@ async function start() {
         saveDownload(await photo(file), name);
       } catch { message('JPG se nepodařilo stáhnout. Zkuste to znovu.', true); }
     });
-    const entry = manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
+    const requested = new URLSearchParams(location.search).get('foto');
+    const entry = inCollection('fotografie').find(photo => shownNumber(photo) === requested)
+      || manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
+    el('jump-metro').onclick = () => showSlide(manifest.photos.find(photo => photo.id === 'POI-METRO'));
     if (!await showSlide(entry)) throw Error();
     if (new URLSearchParams(location.search).get('sekce') === 'vizualizace') scrollToVisuals();
     await loadNotes();
