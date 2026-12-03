@@ -14,6 +14,30 @@ aside{border-top:2px solid var(--green);padding-top:16px}h2{font-size:1.37rem;le
 @media(max-width:450px){.download{font-size:.74rem}.handle{width:38px;height:38px}.caption{font-size:.72rem}.tag{top:8px}.left{left:8px}.right{right:8px}.title-row{gap:8px;margin-bottom:16px}}
 .review-progress{margin:0 0 5px;color:var(--green);font-size:.87rem;font-weight:650;white-space:nowrap}
 .gallery-nav{border-block:1px solid var(--rule);margin-bottom:18px}
+.group-switch{display:flex;flex-wrap:wrap;gap:4px;padding-top:8px}
+.group-switch button{appearance:none;min-height:38px;padding:5px 10px;border:1px solid transparent;border-radius:4px;color:var(--muted);background:transparent;font:inherit;font-weight:600;font-size:.84rem;cursor:pointer}
+.group-switch button[aria-pressed=true]{color:var(--green);border-color:var(--rule);background:#e7eee7}
+.group-switch button:focus-visible{outline:2px solid var(--green);outline-offset:1px}
+.visuals{margin:clamp(34px,6vw,78px) 0 42px;border-top:1px solid var(--rule);padding-top:clamp(22px,3vw,40px);scroll-margin-top:16px}
+.visuals-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;margin-bottom:20px}
+.visuals-heading h2{margin:0;color:var(--ink);font:normal clamp(1.95rem,3.8vw,3rem)/1.08 "Iowan Old Style",Baskerville,Georgia,serif;letter-spacing:-.04em}
+.visuals-heading p{margin:6px 0 0;color:var(--muted);font-size:.92rem}
+#visuals-heading:focus,#photo-title:focus{outline:none}
+.visuals-zip,.visual-downloads button,.visual-review{font:inherit;cursor:pointer}
+.visuals-zip{border:1px solid var(--green);border-radius:5px;background:var(--green);color:white;padding:10px 15px;font-size:.88rem;font-weight:650}
+.visuals-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.4vw,36px)}
+.visual-card{min-width:0}
+.visual-preview{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#dfe3dd;border-radius:5px}
+.visual-info{padding:10px 0 4px;display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:5px 12px}
+.visual-info h3{margin:0;color:var(--ink);font-size:clamp(1.03rem,1.6vw,1.35rem);font-weight:620;letter-spacing:-.025em}
+.visual-downloads{display:flex;gap:5px 16px;flex-wrap:wrap;grid-column:1/-1}
+.visual-downloads button,.visual-review{color:var(--green);border:0;border-bottom:1px solid var(--rule);background:transparent;padding:6px 0;font-size:.83rem;text-align:left}
+.visual-review{color:var(--muted);border-bottom-color:transparent}
+.visual-approved{color:var(--green);font-weight:700}
+.visuals button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+.visuals button:disabled{opacity:.65;cursor:progress}
+.visuals .feedback{margin:8px 0 0}
+@media(max-width:700px){.visuals-grid{grid-template-columns:1fr;gap:23px}.visual-info{grid-template-columns:1fr}.visual-downloads button,.visual-review{min-height:40px}.visuals-heading{align-items:flex-start}}
 .thumbnails{display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin;padding:12px 3px;scroll-padding-inline:6px}
 .thumb{flex:0 0 clamp(77px,8vw,106px);padding:3px;background:none;border:1px solid transparent;border-radius:5px;text-align:left;color:var(--muted);position:relative;min-width:0}
 .thumb img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#e0e4de;border-radius:3px}

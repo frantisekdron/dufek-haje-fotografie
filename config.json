@@ -1,6 +1,7 @@
 {
   "slug": "dufek-haje-fotografie",
-  "title": "Dufek – Háje · 57 fotografií",
+  "title": "Dufek – Háje · 57 fotografií a 2 vizualizace",
   "api": "https://fd-dufek-haje-foto.netlify.app/.netlify/functions/notes",
-  "downloadAllFile": "download-6e4bc38e7cbf0787f67c3658225660577adf93d8a7cdc1e4e2034ae18b49faec.bin"
+  "downloadAllFile": "download-6e4bc38e7cbf0787f67c3658225660577adf93d8a7cdc1e4e2034ae18b49faec.bin",
+  "downloadIsPrevious": true
 }

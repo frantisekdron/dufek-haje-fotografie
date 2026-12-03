@@ -7,9 +7,9 @@
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#f7f6f2">
   <title>Fotografie · Schválení</title>
-  <link rel="stylesheet" href="galerie.css">
-  <script src="config.js?v=2"></script>
-  <script src="galerie.js?v=2" type="module"></script>
+  <link rel="stylesheet" href="galerie.css?v=4">
+  <script src="config.js?v=4"></script>
+  <script src="galerie.js?v=4" type="module"></script>
 </head>
 <body>
   <header class="mast"><div class="wrap mast-inner"><span class="studio"><i aria-hidden="true"></i> FD Studio</span><span>Kontrola fotografií</span></div></header>
@@ -17,11 +17,15 @@
     <div class="title-row"><div><p class="location">Fotografie</p><h1>Fotografie domu a okolí</h1></div><div class="page-actions"><p class="review-progress" id="progress" hidden></p><a id="download-all" class="download-all" role="button" aria-disabled="true">Odkaz ke stažení připravujeme</a></div></div>
     <p id="access" role="status">Načítám porovnání…</p>
     <nav class="gallery-nav" id="gallery-nav" aria-label="Fotografie" hidden>
+      <div class="group-switch" role="group" aria-label="Přejít na část galerie">
+        <button type="button" data-collection="fotografie" aria-pressed="true" aria-controls="thumbnails">Fotografie</button>
+        <button type="button" id="jump-visuals" aria-controls="vizualizace">Vizualizace sousedního domu <span aria-hidden="true">↓</span></button>
+      </div>
       <div class="thumbnails" id="thumbnails"></div>
     </nav>
     <div class="layout" id="workspace" hidden>
       <section class="comparison" aria-label="Porovnání fotografie">
-        <div class="photo-heading"><div><h2 id="photo-title"></h2><p id="photo-number"></p></div><div class="photo-arrows"><button type="button" id="previous" aria-label="Předchozí fotka">‹</button><button type="button" id="next" aria-label="Další fotka">›</button></div></div>
+        <div class="photo-heading"><div><h2 id="photo-title" tabindex="-1"></h2><p id="photo-number"></p></div><div class="photo-arrows"><button type="button" id="previous" aria-label="Předchozí fotka">‹</button><button type="button" id="next" aria-label="Další fotka">›</button></div></div>
         <div class="figure" id="figure" aria-busy="false">
           <img id="after" alt="Fotografie po úpravě" draggable="false">
           <img id="before" alt="Fotografie před úpravou" draggable="false">
@@ -47,5 +51,29 @@
         <div class="history"><h3>Historie této fotky</h3><div id="notes"><p>Načítám…</p></div><button type="button" class="text-action" id="retry" hidden>Načíst znovu</button></div>
       </aside>
     </div>
+    <section id="vizualizace" class="visuals" aria-labelledby="visuals-heading" hidden>
+      <div class="visuals-heading">
+        <div>
+          <h2 id="visuals-heading" tabindex="-1">Vizualizace sousedního domu</h2>
+          <p>Možný budoucí stav sousední parcely podle studie.</p>
+        </div>
+        <button type="button" class="visuals-zip" id="visuals-zip">Stáhnout obě vizualizace (ZIP)</button>
+      </div>
+      <div class="visuals-grid" id="visuals-grid"></div>
+      <p class="feedback" id="visuals-status" role="status" aria-live="polite"></p>
+    </section>
+    <template id="visual-card">
+      <article class="visual-card">
+        <img class="visual-preview" alt="" width="1440" height="810">
+        <div class="visual-info">
+          <h3></h3>
+          <button type="button" class="visual-review">Porovnat a připomínkovat<span class="visual-approved" hidden> · Schváleno</span></button>
+          <div class="visual-downloads">
+            <button type="button" class="get-png">Stáhnout čisté 4K PNG</button>
+            <button type="button" class="get-jpg">Stáhnout JPG s popiskem</button>
+          </div>
+        </div>
+      </article>
+    </template>
   </main>
 </body></html>

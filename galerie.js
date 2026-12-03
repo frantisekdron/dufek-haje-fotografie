@@ -7,7 +7,13 @@ document.querySelector('.location').textContent = config.title;
 const encoder = new TextEncoder();
 const secret = new URLSearchParams(location.hash.slice(1)).get('k') || '';
 const cache = new Map();
+const visualAssets = new Set();
 const thumbnails = new Map();
+const collectionButtons = document.querySelectorAll('[data-collection]');
+const lastSelected = new Map();
+const collectionOf = entry => entry.collection || 'fotografie';
+const shownNumber = entry => entry.displayNumber || entry.id;
+const inCollection = name => manifest.photos.filter(entry => collectionOf(entry) === name);
 const stateNames = { new: 'Přijato', done: 'Hotovo', question: 'K upřesnění', approved: 'Schváleno' };
 const draftKey = 'foto-upravy:' + config.slug + ':' + location.pathname + ':draft';
 let mediaKey, token, manifest, active, version, pendingId;
@@ -26,20 +32,23 @@ function message(text, error = false) {
   el('notice').textContent = text;
 }
 
-async function photo(file) {
+async function mediaAsset(file) {
   if (!cache.has(file)) {
     const request = (async () => {
-      const response = await fetch('media/' + encodeURIComponent(file));
+      const directory = visualAssets.has(file) ? 'vizualizace/' : 'media/';
+      const response = await fetch(directory + encodeURIComponent(file));
       if (!response.ok) throw Error('Soubor se nepodařilo načíst.');
       const bytes = new Uint8Array(await response.arrayBuffer());
       const clear = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes.subarray(0, 12), additionalData: encoder.encode(file) }, mediaKey, bytes.subarray(12));
-      return URL.createObjectURL(new Blob([clear], { type: 'image/jpeg' }));
+      const blob = new Blob([clear], { type: file.startsWith('png-') ? 'image/png' : 'image/jpeg' });
+      return { blob, url: URL.createObjectURL(blob) };
     })();
     cache.set(file, request);
     request.catch(() => cache.delete(file));
   }
   return cache.get(file);
 }
+const photo = async file => (await mediaAsset(file)).url;
 
 async function unlockDownloadAll() {
   if (!config.downloadAllFile) return;
@@ -55,7 +64,7 @@ async function unlockDownloadAll() {
   allLink.target = '_blank';
   allLink.rel = 'noopener noreferrer';
   allLink.removeAttribute('aria-disabled');
-  allLink.textContent = 'Stáhnout vše';
+  allLink.textContent = config.downloadIsPrevious ? 'Původní ZIP · 58 fotek' : 'Stáhnout vše';
 }
 
 async function notesAPI(body) {
@@ -254,13 +263,16 @@ function syncControls() {
   if (!active) return;
   const locked = loading || sending;
   const accepted = approved(active.id, version);
-  el('previous').disabled = locked || manifest.photos[0].id === active.id;
-  el('next').disabled = locked || manifest.photos.at(-1).id === active.id;
+  const entries = inCollection(collectionOf(active));
+  el('previous').disabled = locked || entries[0].id === active.id;
+  el('next').disabled = locked || entries.at(-1).id === active.id;
+  for (const button of collectionButtons) button.disabled = locked;
   for (const id of ['submit', 'text', 'point', 'versions', 'unapprove']) el(id).disabled = locked;
   for (const field of el('point-drafts').querySelectorAll('textarea, button')) field.disabled = locked;
   el('approve').disabled = locked || !notesReady || accepted;
   el('approve').setAttribute('aria-pressed', String(accepted));
-  el('approve-label').textContent = accepted ? 'OK · Schváleno' : 'OK · Schválit fotku';
+  el('approve-label').textContent = accepted ? 'OK · Schváleno'
+    : collectionOf(active) === 'vizualizace' ? 'OK · Schválit vizualizaci' : 'OK · Schválit fotku';
   el('unapprove').hidden = !accepted || !notesReady;
 }
 
@@ -279,11 +291,12 @@ function showRecords() {
     const { button, mark } = thumbnails.get(entry.id);
     const accepted = approved(entry.id, latest(entry));
     mark.hidden = !accepted;
-    total += Number(accepted);
-    button.setAttribute('aria-label', entry.title + ' · ' + entry.id + (accepted ? ' · schváleno' : ''));
+    if (collectionOf(entry) === collectionOf(active)) total += Number(accepted);
+    const label = collectionOf(entry) === 'vizualizace' ? 'Porovnat a připomínkovat · ' + entry.title : entry.title;
+    button.setAttribute('aria-label', label + ' · ' + shownNumber(entry) + (accepted ? ' · schváleno' : ''));
   }
   el('progress').hidden = !notesReady;
-  el('progress').textContent = total + ' z ' + manifest.photos.length + ' schváleno';
+  el('progress').textContent = total + ' z ' + inCollection(collectionOf(active)).length + ' schváleno';
   el('retry').hidden = !notesError;
   updatePointLabels();
   syncControls();
@@ -393,14 +406,14 @@ el('form').addEventListener('submit', async event => {
 });
 
 function buildThumbnails() {
-  for (const entry of manifest.photos) {
+  for (const entry of inCollection('fotografie')) {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'thumb';
     const img = new Image();
     img.alt = '';
     const title = document.createElement('span');
-    title.textContent = entry.id + ' · ' + entry.title;
+    title.textContent = shownNumber(entry) + ' · ' + entry.title;
     const mark = document.createElement('span');
     mark.textContent = 'OK';
     mark.className = 'approved-mark';
@@ -413,14 +426,91 @@ function buildThumbnails() {
   }
 }
 
+function saveDownload(url, name) {
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = name;
+  document.body.append(link);
+  link.click();
+  link.remove();
+}
+
+function bindDownload(button, task) {
+  button.addEventListener('click', async () => {
+    const label = button.textContent;
+    button.disabled = true;
+    button.textContent = 'Připravuji stažení…';
+    const status = el('visuals-status');
+    status.textContent = '';
+    try {
+      await task();
+    } catch {
+      status.textContent = 'Stažení se nepodařilo. Zkuste to prosím znovu.';
+    } finally {
+      button.textContent = label;
+      button.disabled = false;
+    }
+  });
+}
+
+function scrollToVisuals() {
+  el('vizualizace').scrollIntoView({ block: 'start' });
+  el('visuals-heading').focus({ preventScroll: true });
+}
+
+function buildVisuals() {
+  const zip = manifest.visualsZip;
+  for (const part of zip.parts) visualAssets.add(part.file);
+  for (const entry of inCollection('vizualizace')) {
+    const node = el('visual-card').content.cloneNode(true);
+    const card = node.querySelector('article');
+    card.dataset.camera = entry.camera;
+    const title = card.querySelector('h3');
+    title.textContent = entry.title;
+    title.id = 'visual-' + entry.camera;
+    card.setAttribute('aria-labelledby', title.id);
+    const revision = entry.versions.at(-1);
+    const image = card.querySelector('img');
+    photo(revision.image).then(url => { image.src = url; }).catch(() => { image.alt = entry.title; });
+    const review = card.querySelector('.visual-review');
+    thumbnails.set(entry.id, { button: review, mark: card.querySelector('.visual-approved') });
+    review.onclick = async () => {
+      if (await showSlide(entry)) {
+        el('workspace').scrollIntoView({ block: 'start' });
+        el('photo-title').focus({ preventScroll: true });
+      }
+    };
+    bindDownload(card.querySelector('.get-png'), async () => saveDownload(await photo(entry.cleanDownload), entry.cleanName));
+    bindDownload(card.querySelector('.get-jpg'), async () => saveDownload(await photo(revision.download), entry.fileName));
+    el('visuals-grid').append(node);
+  }
+  const fromBase64 = string => Uint8Array.from(atob(string), char => char.charCodeAt(0));
+  bindDownload(el('visuals-zip'), async () => {
+    const pieces = await Promise.all(zip.parts.map(async part => [fromBase64(part.header), (await mediaAsset(part.file)).blob]));
+    const blob = new Blob([...pieces.flat(), fromBase64(zip.footer)], { type: 'application/zip' });
+    if (blob.size !== zip.bytes) throw Error('Neúplný ZIP.');
+    const url = URL.createObjectURL(blob);
+    saveDownload(url, zip.fileName);
+    setTimeout(() => URL.revokeObjectURL(url), 120000);
+  });
+  el('jump-visuals').onclick = scrollToVisuals;
+}
+
 function markActive() {
-  const position = manifest.photos.findIndex(entry => entry.id === active.id);
+  const group = collectionOf(active);
+  const entries = inCollection(group);
+  lastSelected.set(group, active.id);
   el('photo-title').textContent = active.title;
-  el('photo-number').textContent = (position + 1) + ' / ' + manifest.photos.length + ' · snímek ' + active.id;
-  for (const [id, { button }] of thumbnails) {
-    if (id === active.id) button.setAttribute('aria-current', 'true');
+  el('photo-number').textContent = group === 'vizualizace'
+    ? shownNumber(active) + ' · Možný budoucí stav podle studie · DJI ' + active.camera
+    : 'Snímek ' + shownNumber(active) + ' z ' + entries.length;
+  for (const switcher of collectionButtons) switcher.setAttribute('aria-pressed', String(switcher.dataset.collection === group));
+  for (const entry of manifest.photos) {
+    const { button } = thumbnails.get(entry.id);
+    if (entry.id === active.id) button.setAttribute('aria-current', 'true');
     else button.removeAttribute('aria-current');
   }
+  if (group !== 'fotografie') return;
   const strip = el('thumbnails'), button = thumbnails.get(active.id).button;
   const buttonBox = button.getBoundingClientRect(), stripBox = strip.getBoundingClientRect();
   if (buttonBox.left < stripBox.left || buttonBox.right > stripBox.right) {
@@ -429,7 +519,8 @@ function markActive() {
 }
 
 function setVersions() {
-  const options = [new Option('Originál', '0'), ...active.versions.map(v => new Option(v.label || versionName(v.revision), String(v.revision)))];
+  const before = collectionOf(active) === 'vizualizace' ? 'Současný stav' : 'Originál';
+  const options = [new Option(before, '0'), ...active.versions.map(v => new Option(v.label || versionName(v.revision), String(v.revision)))];
   el('versions').replaceChildren(...options);
   el('versions').hidden = options.length === 1;
   el('version').hidden = options.length > 1;
@@ -468,20 +559,25 @@ async function showSlide(selection, number) {
     if (draft?.point && !draft?.points) el('text').value = '';
     pendingId = draft?.point && !draft?.points ? null : draft?.id || null;
     highlighted = null;
+    const visualization = collectionOf(entry) === 'vizualizace';
+    el('leftTag').textContent = visualization ? 'Současný stav' : 'Před';
+    el('rightTag').textContent = visualization ? 'Podle studie' : 'Po';
     el('before').src = before;
-    el('before').alt = active.title + ' · před úpravou';
+    el('before').alt = active.title + (visualization ? ' · současný stav' : ' · před úpravou');
     el('before').hidden = !afterFile;
     el('after').src = after;
-    el('after').alt = active.title + (afterFile ? ' · po úpravě' : ' · originál');
+    el('after').alt = active.title + (afterFile ? (visualization ? ' · možný budoucí stav' : ' · po úpravě') : ' · originál');
     el('figure').style.aspectRatio = base.naturalWidth + ' / ' + base.naturalHeight;
     el('split').hidden = el('divider').hidden = !afterFile;
     el('compare-help').textContent = afterFile ? 'Posuňte čáru pro porovnání.' : 'Zobrazen je originál.';
     el('download').href = after;
     el('download').dataset.file = afterFile ? (entry.versions.find(v => v.revision === number).download || afterFile) : (entry.beforeDownload || entry.before);
-    el('download').download = config.slug + '-' + active.id + (afterFile ? '-v' + number : '-original') + '.jpg';
+    el('download').download = number === latest(entry) && entry.fileName
+      ? entry.fileName : config.slug + '-' + shownNumber(entry) + (afterFile ? '-v' + number : '-original') + '.jpg';
     el('download').hidden = false;
     el('access').hidden = true;
     el('gallery-nav').hidden = el('workspace').hidden = false;
+    el('vizualizace').hidden = false;
     selectionMode(false);
     split(33);
     markActive();
@@ -504,8 +600,17 @@ async function showSlide(selection, number) {
 }
 
 function move(delta) {
-  const i = manifest.photos.findIndex(entry => entry.id === active.id);
-  showSlide(manifest.photos[i + delta]);
+  const entries = inCollection(collectionOf(active));
+  const i = entries.findIndex(entry => entry.id === active.id);
+  showSlide(entries[i + delta]);
+}
+for (const button of collectionButtons) {
+  button.onclick = () => {
+    const group = button.dataset.collection;
+    if (active && group === collectionOf(active)) return;
+    const entries = inCollection(group);
+    showSlide(entries.find(entry => entry.id === lastSelected.get(group)) || entries[0]);
+  };
 }
 el('previous').onclick = () => move(-1);
 el('next').onclick = () => move(1);
@@ -553,21 +658,18 @@ async function start() {
       drafts = saved || {};
     } catch {}
     buildThumbnails();
+    buildVisuals();
     el('download').addEventListener('click', async event => {
       event.preventDefault();
       const file = el('download').dataset.file;
       const name = el('download').download;
       try {
-        const link = document.createElement('a');
-        link.href = await photo(file);
-        link.download = name;
-        document.body.append(link);
-        link.click();
-        link.remove();
+        saveDownload(await photo(file), name);
       } catch { message('JPG se nepodařilo stáhnout. Zkuste to znovu.', true); }
     });
     const entry = manifest.photos.find(photo => photo.id === manifest.defaultPhoto);
     if (!await showSlide(entry)) throw Error();
+    if (new URLSearchParams(location.search).get('sekce') === 'vizualizace') scrollToVisuals();
     await loadNotes();
     window.addEventListener('focus', refresh);
     document.addEventListener('visibilitychange', refresh);
